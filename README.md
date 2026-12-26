@@ -1,8 +1,7 @@
 ## Hi there 👋
-Welcome to my profile! I'm a 3rd-year CS student @ University of Surrey
+Welcome to my profile! I'm a Masters Cyber Security student @ University of Warwick
 
-- 📫 Reach me on my LinkedIn 
-- 😄 Pronouns: he/him
+- 📫 Reach me on my LinkedIn or e-mail!
 - ⚡ Fun fact: I really enjoy playing and writing music!
 
 ## 💻 Tech Stack:
